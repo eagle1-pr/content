@@ -4,16 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>login</title>
+    <style>
+        h1{
+            color: cornflowerblue;
+        }
+        .login{
+            background-color: rgb(129, 174, 174);
+            background-image: url("pic/hacker.jp");
+            background-repeat: repeat-x;
+            background-position: right top;
+            background-attachment: fixed;
+        }
+        .login input{
+         border-color: rgb(76, 66, 53);
+         border-style: inset;
+        }
+      div{
+        width: 300px;
+        margin: 0;
+        padding: 10px;
+        border: 5px solid gray;
+        background-color: aliceblue;
+      }
+      button{
+    background-color: rgb(28, 71, 108);
+    background-repeat: repeat;
+    color:white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 80px;
+    cursor: pointer;
+}
+    </style>
 </head>
 <body>
     <h1>This is login page.</h1>
-    <label for="name">Name:</label>
+    <form class="login">
+    <label for="name">Name:</label><br>
     <input type="text" name="name"  maxlength="25" required><br><br>
-    <label for="email">Email:</label>
+    <label for="email">Email:</label><br>
     <input type="email" name="email" required><br><br>
-    <label for="password">Password:</label>
+    <label for="password">Password:</label><br>
     <input type="password" name="password" maxlength="10" required><br><br>
-    <label for="sex">Sex:</label><br><br>
+    <label for="sex">Sex:</label><br>
     <input type="radio" name="sex" value="male" required>
     <label for="male">Male:</label>
     <input type="radio" name="sex" value="female" required>
@@ -27,10 +60,18 @@
     </select> <br><br>
     <label for="info">Additional information about you:</label><br>
     <textarea name="info" row="6" col="15"></textarea><br><br>
-    <h>Go forward to explore more</h><br>
-    <label for="go">Click here:</label>
+   <t><button type="submite">Submite</button></t>
+   <button type="reset" text>Clear</button>    
+</form>
+    <h style="font-family: Georgia, 'Times New Roman', Times, serif;">Go forward to explore more</h><br>
+    <div>
+           <label for="go">Click here:</label>
     <a href="file.html">Files</a><br>
    &nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  <a href="about.html">About Us</a><br>
    &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  <a href="contact.html">Contact Us</a>
+    </div>
+ 
+    
+
 </body>
 </html>
